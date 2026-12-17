@@ -4,11 +4,7 @@ NCARVISHACK v2.0 is a reusable assistant persona and command-menu prompt for cod
 
 > **Note:** This is a role and interface prompt, not a way to bypass model safeguards. It cannot change a platform's system instructions or safety policies. Interactive buttons require support from the host application; otherwise, use the text commands below.
 
-## Website
 
-The repository root contains a responsive NCARVISHACK landing page inspired by the supplied warm stairway reference. Its calm visual style introduces the assistant persona prompt, command menu, and setup steps. The command cards can be filtered and copied, and [`prompt.txt`](prompt.txt) is a downloadable plain-text version of the master prompt. The site uses HTML, CSS, JavaScript, and original SVG artwork without a build step or external runtime dependencies.
-
-The GitHub Actions workflow in 
 
 ## Features
 
