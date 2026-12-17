@@ -8,7 +8,7 @@ NCARVISHACK is a purple-themed assistant persona and command-menu prompt for cod
 
 The repository root also contains a responsive, static Haven retreat landing page inspired by the supplied warm stairway reference. It uses original SVG artwork and plain HTML, CSS, and JavaScript, with no build step or external runtime dependencies.
 
-The GitHub Actions workflow in `.github/workflows/pages.yml` publishes the site on pushes to `main` and can enable GitHub Pages using Actions as its source. Once deployment completes, the site will be available at [beluuwuleo1.github.io/ncarvishack-](https://beluuwuleo1.github.io/ncarvishack-/).
+The GitHub Actions workflow in `.github/workflows/pages.yml` publishes the site on pushes to `main`. GitHub Pages must first be enabled for the repository with **Settings → Pages → Build and deployment → Source: GitHub Actions**. The available GitHub integration cannot enable that repository setting, so an administrator must complete this one-time step before the first deployment. Once deployment completes, the site will be available at [beluuwuleo1.github.io/ncarvishack-](https://beluuwuleo1.github.io/ncarvishack-/).
 
 ## Features
 
