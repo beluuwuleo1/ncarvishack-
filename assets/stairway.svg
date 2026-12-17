@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 980" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#553c48"/>
+      <stop offset=".42" stop-color="#c05a43"/>
+      <stop offset="1" stop-color="#f28a52"/>
+    </linearGradient>
+    <linearGradient id="portal" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#fff5d5"/>
+      <stop offset="1" stop-color="#ffd59b"/>
+    </linearGradient>
+    <linearGradient id="stairwell" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#ff9a4f"/>
+      <stop offset=".55" stop-color="#df4c25"/>
+      <stop offset="1" stop-color="#762d31"/>
+    </linearGradient>
+    <radialGradient id="sun-glow">
+      <stop stop-color="#fff8d9" stop-opacity=".95"/>
+      <stop offset=".22" stop-color="#ffd292" stop-opacity=".66"/>
+      <stop offset="1" stop-color="#ff9a5c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cloud" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#f7c7b1" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#efe4e0" stop-opacity=".08"/>
+    </linearGradient>
+    <filter id="soft">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <clipPath id="stairs">
+      <path d="M748 300H852L1510 980H90L748 300Z"/>
+    </clipPath>
+  </defs>
+
+  <path fill="url(#sky)" d="M0 0h1600v980H0z"/>
+  <ellipse cx="820" cy="320" rx="540" ry="420" fill="url(#sun-glow)"/>
+  <path fill="#342b39" opacity=".22" d="M0 0h620L480 410 0 620z"/>
+  <path fill="#ffb16e" opacity=".22" d="M1240 0h360v980h-150l-110-430z"/>
+
+  <g fill="url(#cloud)" filter="url(#soft)" opacity=".8">
+    <ellipse cx="210" cy="610" rx="330" ry="130"/>
+    <ellipse cx="480" cy="580" rx="250" ry="105"/>
+    <ellipse cx="1330" cy="540" rx="330" ry="125"/>
+    <ellipse cx="1110" cy="620" rx="250" ry="100"/>
+    <ellipse cx="760" cy="500" rx="220" ry="70" opacity=".55"/>
+  </g>
+  <g fill="#f3d9cd" opacity=".2" filter="url(#soft)">
+    <ellipse cx="130" cy="760" rx="360" ry="95"/>
+    <ellipse cx="1430" cy="730" rx="360" ry="110"/>
+  </g>
+
+  <ellipse cx="800" cy="235" rx="175" ry="160" fill="#fff3cd" opacity=".6" filter="url(#glow)"/>
+  <path d="M750 0h100v300H750z" fill="url(#portal)"/>
+  <path d="M738 0h12v310h-12zM850 0h12v310h-12z" fill="#fff7df" opacity=".48"/>
+
+  <path d="M748 300H852L1510 980H90L748 300Z" fill="url(#stairwell)"/>
+  <g clip-path="url(#stairs)" fill="none">
+    <path d="M730 344h140" stroke="#ffd28a" stroke-width="8" opacity=".76"/>
+    <path d="M690 392h220" stroke="#ffb568" stroke-width="10" opacity=".84"/>
+    <path d="M645 445h310" stroke="#ffd18a" stroke-width="12" opacity=".8"/>
+    <path d="M590 502h420" stroke="#ffae62" stroke-width="14" opacity=".86"/>
+    <path d="M530 564h540" stroke="#ffca79" stroke-width="16" opacity=".82"/>
+    <path d="M465 632h670" stroke="#ff9b50" stroke-width="18" opacity=".88"/>
+    <path d="M395 706h810" stroke="#f9823f" stroke-width="20" opacity=".88"/>
+    <path d="M320 786h960" stroke="#ffab5d" stroke-width="23" opacity=".9"/>
+    <path d="M240 872h1120" stroke="#e35a32" stroke-width="26" opacity=".92"/>
+    <path d="M160 962h1280" stroke="#ff9b4a" stroke-width="30" opacity=".95"/>
+  </g>
+  <path d="M748 300h16L118 980H90l658-680Z" fill="#ffd28b" opacity=".28"/>
+  <path d="M836 300h16l658 680h-28L836 300Z" fill="#772e32" opacity=".34"/>
+
+  <g fill="#34262b">
+    <circle cx="805" cy="514" r="13"/>
+    <path d="M792 531q13-8 26 0l11 57-9 37h-8l-3-31-5-3-5 34h-9l2-42-9-28z"/>
+    <path d="m793 540-17 36 5 4 21-27m16-13 15 34-5 4-20-26" fill="#34262b"/>
+  </g>
+  <ellipse cx="805" cy="627" rx="28" ry="7" fill="#572e32" opacity=".28"/>
+
+  <g fill="#fff0df" opacity=".18">
+    <circle cx="315" cy="462" r="2"/>
+    <circle cx="1250" cy="387" r="2"/>
+    <circle cx="1184" cy="662" r="3"/>
+    <circle cx="440" cy="708" r="2"/>
+    <circle cx="1380" cy="588" r="2"/>
+    <circle cx="250" cy="560" r="3"/>
+  </g>
+</svg>

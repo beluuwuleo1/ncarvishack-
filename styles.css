@@ -1,0 +1,892 @@
+:root {
+  color-scheme: light;
+  --paper: #f5eee7;
+  --paper-deep: #eee3d9;
+  --ink: #332724;
+  --ink-soft: #6d5a53;
+  --terracotta: #ad503b;
+  --line: rgba(67, 45, 37, 0.18);
+  --serif: "Iowan Old Style", "Baskerville", "Palatino Linotype", "Book Antiqua", Georgia, serif;
+  --sans: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 2rem;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #f6c6a9;
+  outline-offset: 5px;
+}
+
+.skip-link {
+  position: fixed;
+  z-index: 20;
+  top: 0.75rem;
+  left: 0.75rem;
+  padding: 0.75rem 1rem;
+  transform: translateY(-160%);
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.hero {
+  position: relative;
+  display: flex;
+  min-height: max(720px, 100svh);
+  overflow: hidden;
+  align-items: flex-end;
+  isolation: isolate;
+  background: #bc6147;
+  color: #fffaf5;
+}
+
+.hero-art,
+.hero-shade {
+  position: absolute;
+  z-index: -2;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-art {
+  object-fit: cover;
+  object-position: center 54%;
+}
+
+.hero-shade {
+  z-index: -1;
+  background:
+    linear-gradient(90deg, rgba(42, 27, 35, 0.56), transparent 68%),
+    linear-gradient(0deg, rgba(38, 27, 30, 0.52), transparent 38%, rgba(52, 33, 35, 0.08));
+}
+
+.site-header {
+  position: absolute;
+  z-index: 5;
+  top: 0;
+  left: 0;
+  display: flex;
+  width: 100%;
+  min-height: 92px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 clamp(1.5rem, 6vw, 6.5rem);
+}
+
+.wordmark {
+  color: #fffaf5;
+  font-size: 1.2rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+
+.wordmark span {
+  padding: 0 0.04em;
+  color: #f0b495;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.5rem, 3.2vw, 3.5rem);
+  font-size: 0.71rem;
+  letter-spacing: 0.06em;
+}
+
+.navigation > a:not(.nav-cta) {
+  opacity: 0.84;
+  transition: opacity 180ms ease;
+}
+
+.navigation > a:not(.nav-cta):hover {
+  opacity: 1;
+}
+
+.nav-cta {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  gap: 1.2rem;
+  border: 1px solid rgba(255, 250, 245, 0.66);
+  padding: 0 1rem;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.nav-cta:hover {
+  background: #fffaf5;
+  color: var(--ink);
+}
+
+.nav-cta span,
+.text-link span,
+.closing-link span {
+  font-size: 1rem;
+}
+
+.menu-toggle {
+  display: none;
+}
+
+.hero-copy {
+  width: min(920px, 75%);
+  padding: 0 0 clamp(7rem, 12vh, 10rem) clamp(1.5rem, 10vw, 10rem);
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin: 0 0 1.25rem;
+  font-size: 0.65rem;
+  font-weight: 500;
+  letter-spacing: 0.19em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+
+.eyebrow > span {
+  width: 22px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.75;
+}
+
+.hero h1,
+.intro h2,
+.rituals h2,
+.closing h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(3.5rem, 6.5vw, 7rem);
+  font-weight: 400;
+  letter-spacing: -0.055em;
+  line-height: 0.89;
+}
+
+.hero h1 {
+  max-width: 800px;
+  text-wrap: balance;
+}
+
+.hero-description {
+  max-width: 340px;
+  margin: 1.65rem 0 1.5rem;
+  color: rgba(255, 250, 245, 0.82);
+  font-size: 0.86rem;
+  line-height: 1.8;
+}
+
+.hero-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  font-family: var(--serif);
+  font-size: 1.1rem;
+  font-style: italic;
+}
+
+.hero-link-icon {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border: 1px solid rgba(255, 250, 245, 0.66);
+  border-radius: 50%;
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  font-style: normal;
+  transition: color 180ms ease, background 180ms ease;
+}
+
+.hero-link:hover .hero-link-icon {
+  background: #fffaf5;
+  color: var(--ink);
+}
+
+.hero-note {
+  position: absolute;
+  right: clamp(2rem, 11vw, 11rem);
+  bottom: clamp(8rem, 15vh, 12rem);
+  width: 180px;
+  color: rgba(255, 250, 245, 0.9);
+}
+
+.note-index {
+  font-size: 0.58rem;
+  letter-spacing: 0.16em;
+}
+
+.hero-note p {
+  margin: 0.8rem 0 1rem;
+  font-family: var(--serif);
+  font-size: 1.2rem;
+  line-height: 1.2;
+}
+
+.note-rule {
+  display: block;
+  width: 100%;
+  height: 1px;
+  background: rgba(255, 250, 245, 0.56);
+}
+
+.hero-bottom {
+  position: absolute;
+  right: clamp(1.5rem, 6vw, 6.5rem);
+  bottom: 1.7rem;
+  left: clamp(1.5rem, 6vw, 6.5rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: rgba(255, 250, 245, 0.76);
+  font-size: 0.61rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.hero-bottom a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.section-wrap {
+  width: min(1440px, 100%);
+  margin: 0 auto;
+  padding-right: clamp(1.5rem, 10vw, 10rem);
+  padding-left: clamp(1.5rem, 10vw, 10rem);
+}
+
+.intro {
+  padding-top: clamp(6rem, 12vw, 12rem);
+  padding-bottom: clamp(5rem, 10vw, 10rem);
+}
+
+.section-kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  color: var(--ink-soft);
+  font-size: 0.62rem;
+  letter-spacing: 0.15em;
+}
+
+.section-kicker span {
+  color: var(--terracotta);
+  font-size: 0.65rem;
+}
+
+.intro-content {
+  display: grid;
+  grid-template-columns: 1.1fr 0.65fr;
+  align-items: end;
+  column-gap: 4rem;
+  margin-top: clamp(3rem, 7vw, 7rem);
+}
+
+.intro-heading {
+  align-self: end;
+}
+
+.intro-heading .eyebrow {
+  margin-bottom: 1.25rem;
+}
+
+.eyebrow-dark {
+  color: var(--terracotta);
+}
+
+.intro h2,
+.rituals h2 {
+  font-size: clamp(3.4rem, 6.2vw, 6.2rem);
+}
+
+.intro h2 em,
+.rituals h2 em,
+.closing h2 em {
+  color: var(--terracotta);
+  font-weight: 400;
+}
+
+.intro-aside {
+  max-width: 365px;
+  padding: 0 0 0.4rem;
+}
+
+.intro-aside p,
+.rituals-lede {
+  margin: 0 0 1.4rem;
+  color: var(--ink-soft);
+  font-size: 0.9rem;
+  line-height: 1.9;
+}
+
+.text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 0.55rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.035em;
+}
+
+.horizon-art {
+  position: relative;
+  display: flex;
+  height: clamp(200px, 32vw, 420px);
+  overflow: hidden;
+  align-items: flex-end;
+  margin-top: clamp(4rem, 9vw, 9rem);
+  background:
+    radial-gradient(ellipse at 74% 35%, rgba(245, 194, 147, 0.88) 0 8%, transparent 8.5%),
+    linear-gradient(162deg, transparent 48%, rgba(96, 71, 66, 0.16) 48.2% 49%, transparent 49.2%),
+    linear-gradient(180deg, #e8c3ad 0%, #d79578 58%, #9a6c63 100%);
+}
+
+.horizon-art::before,
+.horizon-art::after {
+  position: absolute;
+  right: -5%;
+  bottom: 0;
+  left: -5%;
+  height: 48%;
+  background: #8d6963;
+  content: "";
+  clip-path: polygon(0 63%, 15% 47%, 27% 62%, 46% 22%, 62% 55%, 79% 31%, 100% 57%, 100% 100%, 0 100%);
+  opacity: 0.56;
+}
+
+.horizon-art::after {
+  height: 29%;
+  background: #715958;
+  clip-path: polygon(0 55%, 20% 44%, 37% 70%, 59% 31%, 79% 61%, 100% 35%, 100% 100%, 0 100%);
+  opacity: 0.74;
+}
+
+.horizon-sun {
+  position: absolute;
+  top: 22%;
+  right: 22%;
+  width: clamp(55px, 8vw, 110px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #f4d0a6;
+  box-shadow: 0 0 70px 20px rgba(245, 197, 149, 0.32);
+}
+
+.horizon-line {
+  position: absolute;
+  z-index: 1;
+  right: 0;
+  bottom: 20%;
+  left: 0;
+  height: 1px;
+  background: rgba(255, 239, 222, 0.42);
+}
+
+.horizon-caption {
+  position: relative;
+  z-index: 2;
+  padding: 0 0 1.5rem 1.5rem;
+  color: #fff5ea;
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  font-style: italic;
+}
+
+.rituals {
+  background: var(--paper-deep);
+}
+
+.rituals-inner {
+  padding-top: clamp(5rem, 9vw, 9rem);
+  padding-bottom: clamp(6rem, 10vw, 10rem);
+}
+
+.rituals-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-top: clamp(3rem, 6vw, 6rem);
+}
+
+.rituals-lede {
+  max-width: 260px;
+  margin-bottom: 0.4rem;
+}
+
+.ritual-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: clamp(4rem, 8vw, 7rem);
+  border-top: 1px solid var(--line);
+}
+
+.ritual-card {
+  position: relative;
+  min-height: 270px;
+  padding: 2rem clamp(1rem, 3vw, 3rem) 0 0;
+}
+
+.ritual-card + .ritual-card {
+  border-left: 1px solid var(--line);
+  padding-left: clamp(1.25rem, 3vw, 3rem);
+}
+
+.ritual-number {
+  color: var(--terracotta);
+  font-size: 0.62rem;
+  letter-spacing: 0.15em;
+}
+
+.ritual-icon {
+  position: relative;
+  width: 35px;
+  height: 35px;
+  margin: 2rem 0 1.7rem;
+  color: var(--terracotta);
+}
+
+.icon-sunrise::before {
+  position: absolute;
+  top: 7px;
+  left: 7px;
+  width: 20px;
+  height: 20px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  content: "";
+}
+
+.icon-sunrise::after {
+  position: absolute;
+  right: 0;
+  bottom: 4px;
+  left: 0;
+  height: 1px;
+  background: currentColor;
+  box-shadow: 0 -7px 0 -0.2px currentColor;
+  content: "";
+}
+
+.icon-breath::before,
+.icon-breath::after {
+  position: absolute;
+  top: 8px;
+  left: 1px;
+  width: 31px;
+  height: 14px;
+  border-top: 1px solid currentColor;
+  border-radius: 50%;
+  content: "";
+}
+
+.icon-breath::after {
+  top: 16px;
+  left: 5px;
+  width: 24px;
+}
+
+.icon-evening::before {
+  position: absolute;
+  top: 5px;
+  left: 6px;
+  width: 21px;
+  height: 21px;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  content: "";
+}
+
+.icon-evening::after {
+  position: absolute;
+  top: 1px;
+  right: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--paper-deep);
+  content: "";
+}
+
+.ritual-card h3 {
+  margin: 0 0 0.7rem;
+  font-family: var(--serif);
+  font-size: 1.55rem;
+  font-weight: 400;
+}
+
+.ritual-card p {
+  max-width: 275px;
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.78rem;
+  line-height: 1.8;
+}
+
+.closing {
+  position: relative;
+  display: flex;
+  min-height: 580px;
+  overflow: hidden;
+  align-items: center;
+  justify-content: center;
+  background: #473c3b;
+  color: #fffaf5;
+  text-align: center;
+}
+
+.closing-glow {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 50% 105%, rgba(209, 137, 104, 0.7), transparent 45%),
+    radial-gradient(ellipse at 50% 100%, rgba(177, 108, 87, 0.5), transparent 70%),
+    linear-gradient(180deg, #453a3a, #715451);
+}
+
+.closing-glow::before,
+.closing-glow::after {
+  position: absolute;
+  right: -8%;
+  bottom: 0;
+  left: -8%;
+  height: 47%;
+  border-top: 1px solid rgba(255, 231, 210, 0.18);
+  background: rgba(239, 170, 127, 0.09);
+  clip-path: polygon(0 100%, 37% 60%, 50% 18%, 63% 60%, 100% 100%);
+  content: "";
+}
+
+.closing-glow::after {
+  bottom: -5%;
+  height: 31%;
+  background: rgba(245, 184, 145, 0.13);
+  clip-path: polygon(0 100%, 43% 72%, 50% 25%, 57% 72%, 100% 100%);
+}
+
+.closing-content {
+  position: relative;
+  padding: 5rem 1.5rem;
+}
+
+.closing .eyebrow {
+  justify-content: center;
+  color: #f0c3a6;
+}
+
+.closing h2 {
+  font-size: clamp(3.8rem, 8vw, 7.5rem);
+}
+
+.closing h2 em {
+  color: #f0c3a6;
+}
+
+.closing-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 2.2rem;
+  border-bottom: 1px solid rgba(255, 250, 245, 0.56);
+  padding-bottom: 0.65rem;
+  font-family: var(--serif);
+  font-size: 1.15rem;
+  font-style: italic;
+}
+
+.closing-note {
+  position: absolute;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  left: 1.5rem;
+  margin: 0;
+  color: rgba(255, 250, 245, 0.72);
+  font-size: 0.62rem;
+  letter-spacing: 0.08em;
+}
+
+.site-footer {
+  display: flex;
+  min-height: 92px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.25rem clamp(1.5rem, 6vw, 6.5rem);
+  color: var(--ink-soft);
+  font-size: 0.65rem;
+  letter-spacing: 0.04em;
+}
+
+.wordmark-dark {
+  color: var(--ink);
+}
+
+.site-footer > a:last-child {
+  white-space: nowrap;
+}
+
+@media (max-width: 760px) {
+  .hero {
+    min-height: max(760px, 100svh);
+  }
+
+  .hero-art {
+    object-position: 52% center;
+  }
+
+  .hero-shade {
+    background:
+      linear-gradient(0deg, rgba(38, 27, 30, 0.64), transparent 58%),
+      linear-gradient(180deg, rgba(52, 33, 35, 0.3), transparent 28%);
+  }
+
+  .site-header {
+    min-height: 76px;
+    padding: 0 1.4rem;
+  }
+
+  .wordmark {
+    font-size: 1.05rem;
+  }
+
+  .menu-toggle {
+    z-index: 7;
+    display: flex;
+    width: 44px;
+    height: 44px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    border: 1px solid rgba(255, 250, 245, 0.68);
+    border-radius: 50%;
+    background: transparent;
+    color: #fffaf5;
+    cursor: pointer;
+  }
+
+  .menu-toggle span {
+    width: 15px;
+    height: 1px;
+    background: currentColor;
+    transition: transform 180ms ease;
+  }
+
+  .menu-toggle[aria-expanded="true"] span:first-child {
+    transform: translateY(3.5px) rotate(45deg);
+  }
+
+  .menu-toggle[aria-expanded="true"] span:last-child {
+    transform: translateY(-3.5px) rotate(-45deg);
+  }
+
+  .navigation {
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    display: flex;
+    visibility: hidden;
+    min-height: 330px;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    gap: 0;
+    padding: 5rem 1.5rem 1.5rem;
+    transform: translateY(-10px);
+    background: rgba(54, 39, 39, 0.97);
+    opacity: 0;
+    transition: opacity 180ms ease, transform 180ms ease, visibility 180ms;
+  }
+
+  .navigation.is-open {
+    visibility: visible;
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  .navigation > a:not(.nav-cta) {
+    border-bottom: 1px solid rgba(255, 250, 245, 0.17);
+    padding: 1rem 0;
+    font-size: 0.82rem;
+  }
+
+  .nav-cta {
+    justify-content: space-between;
+    margin-top: 1.2rem;
+    padding: 0 1rem;
+  }
+
+  .hero-copy {
+    width: 100%;
+    padding: 0 1.5rem 8.5rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(3.5rem, 14vw, 6rem);
+  }
+
+  .hero-description {
+    max-width: 300px;
+    font-size: 0.82rem;
+  }
+
+  .hero-note {
+    right: 1.5rem;
+    bottom: 5.3rem;
+    width: 115px;
+  }
+
+  .hero-note p {
+    font-size: 1rem;
+  }
+
+  .hero-bottom {
+    right: 1.5rem;
+    bottom: 1.4rem;
+    left: 1.5rem;
+    font-size: 0.55rem;
+  }
+
+  .hero-bottom > span {
+    max-width: 180px;
+    line-height: 1.6;
+  }
+
+  .section-wrap {
+    padding-right: 1.5rem;
+    padding-left: 1.5rem;
+  }
+
+  .intro-content {
+    grid-template-columns: 1fr;
+    row-gap: 2rem;
+  }
+
+  .intro h2,
+  .rituals h2 {
+    font-size: clamp(3.4rem, 13vw, 5.4rem);
+  }
+
+  .intro-aside {
+    max-width: 440px;
+  }
+
+  .horizon-art {
+    height: 260px;
+    margin-top: 3.5rem;
+  }
+
+  .rituals-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .rituals-lede {
+    max-width: 350px;
+  }
+
+  .ritual-grid {
+    grid-template-columns: 1fr;
+    margin-top: 3rem;
+  }
+
+  .ritual-card,
+  .ritual-card + .ritual-card {
+    min-height: 0;
+    border-left: 0;
+    border-bottom: 1px solid var(--line);
+    padding: 1.5rem 0 2rem;
+  }
+
+  .ritual-card:first-child {
+    padding-top: 1.5rem;
+  }
+
+  .ritual-icon {
+    margin: 1.35rem 0 1rem;
+  }
+
+  .ritual-card p {
+    max-width: 360px;
+  }
+
+  .closing {
+    min-height: 500px;
+  }
+
+  .site-footer {
+    flex-wrap: wrap;
+    padding: 1.4rem 1.5rem;
+    font-size: 0.6rem;
+  }
+
+  .site-footer > span {
+    order: 1;
+    width: 100%;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero h1 {
+    font-size: 3.15rem;
+  }
+
+  .hero-note {
+    width: 96px;
+  }
+
+  .hero-note p {
+    font-size: 0.9rem;
+  }
+
+  .hero-bottom > span {
+    max-width: 145px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
