@@ -8,7 +8,7 @@ NCARVISHACK v2.0 is a reusable assistant persona and command-menu prompt for cod
 
 The repository root contains a responsive NCARVISHACK landing page inspired by the supplied warm stairway reference. Its calm visual style introduces the assistant persona prompt, command menu, and setup steps. The command cards can be filtered and copied, and [`prompt.txt`](prompt.txt) is a downloadable plain-text version of the master prompt. The site uses HTML, CSS, JavaScript, and original SVG artwork without a build step or external runtime dependencies.
 
-The GitHub Actions workflow in `.github/workflows/pages.yml` publishes the site on pushes to `main`. GitHub Pages must first be enabled for the repository with **Settings → Pages → Build and deployment → Source: GitHub Actions**. The available GitHub integration cannot enable that repository setting, so an administrator must complete this one-time step before the first deployment. Once deployment completes, the site will be available at [beluuwuleo1.github.io/ncarvishack-](https://beluuwuleo1.github.io/ncarvishack-/).
+The GitHub Actions workflow in 
 
 ## Features
 
