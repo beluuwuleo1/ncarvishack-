@@ -40,8 +40,8 @@ a {
 
 a:focus-visible,
 button:focus-visible {
-  outline: 2px solid #f6c6a9;
-  outline-offset: 5px;
+  outline: 2px solid #ad503b;
+  outline-offset: 4px;
 }
 
 .skip-link {
@@ -87,8 +87,8 @@ button:focus-visible {
 .hero-shade {
   z-index: -1;
   background:
-    linear-gradient(90deg, rgba(42, 27, 35, 0.56), transparent 68%),
-    linear-gradient(0deg, rgba(38, 27, 30, 0.52), transparent 38%, rgba(52, 33, 35, 0.08));
+    linear-gradient(90deg, rgba(42, 27, 35, 0.56), transparent 76%),
+    linear-gradient(0deg, rgba(38, 27, 30, 0.58), transparent 48%, rgba(52, 33, 35, 0.08));
 }
 
 .site-header {
@@ -106,9 +106,10 @@ button:focus-visible {
 
 .wordmark {
   color: #fffaf5;
-  font-size: 1.2rem;
+  font-size: 0.94rem;
   font-weight: 600;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.12em;
+  white-space: nowrap;
 }
 
 .wordmark span {
@@ -119,8 +120,8 @@ button:focus-visible {
 .navigation {
   display: flex;
   align-items: center;
-  gap: clamp(1.5rem, 3.2vw, 3.5rem);
-  font-size: 0.71rem;
+  gap: clamp(1.4rem, 3vw, 3rem);
+  font-size: 0.7rem;
   letter-spacing: 0.06em;
 }
 
@@ -137,7 +138,7 @@ button:focus-visible {
   display: inline-flex;
   min-height: 42px;
   align-items: center;
-  gap: 1.2rem;
+  gap: 1.1rem;
   border: 1px solid rgba(255, 250, 245, 0.66);
   padding: 0 1rem;
   transition: background-color 180ms ease, color 180ms ease;
@@ -148,18 +149,12 @@ button:focus-visible {
   color: var(--ink);
 }
 
-.nav-cta span,
-.text-link span,
-.closing-link span {
-  font-size: 1rem;
-}
-
 .menu-toggle {
   display: none;
 }
 
 .hero-copy {
-  width: min(920px, 75%);
+  width: min(1050px, 82%);
   padding: 0 0 clamp(7rem, 12vh, 10rem) clamp(1.5rem, 10vw, 10rem);
 }
 
@@ -168,9 +163,9 @@ button:focus-visible {
   align-items: center;
   gap: 0.7rem;
   margin: 0 0 1.25rem;
-  font-size: 0.65rem;
+  font-size: 0.64rem;
   font-weight: 500;
-  letter-spacing: 0.19em;
+  letter-spacing: 0.18em;
   line-height: 1.5;
   text-transform: uppercase;
 }
@@ -188,31 +183,38 @@ button:focus-visible {
 .closing h2 {
   margin: 0;
   font-family: var(--serif);
-  font-size: clamp(3.5rem, 6.5vw, 7rem);
+  font-size: clamp(3.4rem, 6.2vw, 6.8rem);
   font-weight: 400;
   letter-spacing: -0.055em;
-  line-height: 0.89;
+  line-height: 0.93;
 }
 
 .hero h1 {
-  max-width: 800px;
+  max-width: 980px;
+  font-size: clamp(3.6rem, 7vw, 7.3rem);
   text-wrap: balance;
 }
 
 .hero-description {
-  max-width: 340px;
-  margin: 1.65rem 0 1.5rem;
-  color: rgba(255, 250, 245, 0.82);
-  font-size: 0.86rem;
+  max-width: 430px;
+  margin: 1.5rem 0 1.6rem;
+  color: rgba(255, 250, 245, 0.86);
+  font-size: 0.88rem;
   line-height: 1.8;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.7rem;
 }
 
 .hero-link {
   display: inline-flex;
   align-items: center;
-  gap: 0.85rem;
+  gap: 0.8rem;
   font-family: var(--serif);
-  font-size: 1.1rem;
+  font-size: 1.05rem;
   font-style: italic;
 }
 
@@ -234,24 +236,36 @@ button:focus-visible {
   color: var(--ink);
 }
 
+.hero-secondary {
+  border-bottom: 1px solid rgba(255, 250, 245, 0.55);
+  padding: 0.4rem 0;
+  color: rgba(255, 250, 245, 0.9);
+  font-size: 0.69rem;
+  letter-spacing: 0.045em;
+}
+
+.hero-secondary span {
+  margin-left: 0.35rem;
+}
+
 .hero-note {
   position: absolute;
-  right: clamp(2rem, 11vw, 11rem);
+  right: clamp(2rem, 10vw, 10rem);
   bottom: clamp(8rem, 15vh, 12rem);
-  width: 180px;
-  color: rgba(255, 250, 245, 0.9);
+  width: 205px;
+  color: rgba(255, 250, 245, 0.92);
 }
 
 .note-index {
-  font-size: 0.58rem;
-  letter-spacing: 0.16em;
+  font-size: 0.53rem;
+  letter-spacing: 0.12em;
 }
 
 .hero-note p {
   margin: 0.8rem 0 1rem;
   font-family: var(--serif);
-  font-size: 1.2rem;
-  line-height: 1.2;
+  font-size: 1.1rem;
+  line-height: 1.25;
 }
 
 .note-rule {
@@ -270,15 +284,16 @@ button:focus-visible {
   align-items: center;
   justify-content: space-between;
   color: rgba(255, 250, 245, 0.76);
-  font-size: 0.61rem;
-  letter-spacing: 0.1em;
+  font-size: 0.59rem;
+  letter-spacing: 0.09em;
   text-transform: uppercase;
 }
 
 .hero-bottom a {
   display: inline-flex;
   align-items: center;
-  gap: 0.8rem;
+  gap: 0.7rem;
+  white-space: nowrap;
 }
 
 .section-wrap {
@@ -298,13 +313,13 @@ button:focus-visible {
   align-items: center;
   gap: 0.8rem;
   color: var(--ink-soft);
-  font-size: 0.62rem;
+  font-size: 0.61rem;
   letter-spacing: 0.15em;
 }
 
 .section-kicker span {
   color: var(--terracotta);
-  font-size: 0.65rem;
+  font-size: 0.64rem;
 }
 
 .intro-content {
@@ -329,7 +344,7 @@ button:focus-visible {
 
 .intro h2,
 .rituals h2 {
-  font-size: clamp(3.4rem, 6.2vw, 6.2rem);
+  font-size: clamp(3.3rem, 6vw, 6rem);
 }
 
 .intro h2 em,
@@ -340,7 +355,7 @@ button:focus-visible {
 }
 
 .intro-aside {
-  max-width: 365px;
+  max-width: 400px;
   padding: 0 0 0.4rem;
 }
 
@@ -348,7 +363,7 @@ button:focus-visible {
 .rituals-lede {
   margin: 0 0 1.4rem;
   color: var(--ink-soft);
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   line-height: 1.9;
 }
 
@@ -358,7 +373,7 @@ button:focus-visible {
   gap: 1rem;
   border-bottom: 1px solid var(--line);
   padding-bottom: 0.55rem;
-  font-size: 0.72rem;
+  font-size: 0.71rem;
   letter-spacing: 0.035em;
 }
 
@@ -432,7 +447,7 @@ button:focus-visible {
 
 .rituals-inner {
   padding-top: clamp(5rem, 9vw, 9rem);
-  padding-bottom: clamp(6rem, 10vw, 10rem);
+  padding-bottom: clamp(5rem, 9vw, 9rem);
 }
 
 .rituals-heading {
@@ -444,123 +459,188 @@ button:focus-visible {
 }
 
 .rituals-lede {
-  max-width: 260px;
+  max-width: 320px;
   margin-bottom: 0.4rem;
 }
 
-.ritual-grid {
+.command-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin: 3.5rem 0 1.25rem;
+}
+
+.filter-button {
+  min-height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 0.55rem 1rem;
+  background: transparent;
+  color: var(--ink-soft);
+  font: inherit;
+  font-size: 0.68rem;
+  cursor: pointer;
+  transition: background 180ms ease, border-color 180ms ease, color 180ms ease;
+}
+
+.filter-button:hover,
+.filter-button.is-active {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.command-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  margin-top: clamp(4rem, 8vw, 7rem);
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   border-top: 1px solid var(--line);
-}
-
-.ritual-card {
-  position: relative;
-  min-height: 270px;
-  padding: 2rem clamp(1rem, 3vw, 3rem) 0 0;
-}
-
-.ritual-card + .ritual-card {
   border-left: 1px solid var(--line);
-  padding-left: clamp(1.25rem, 3vw, 3rem);
 }
 
-.ritual-number {
+.command-card {
+  display: flex;
+  min-height: 190px;
+  flex-direction: column;
+  align-items: flex-start;
+  border: 0;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 1.3rem 1.35rem;
+  background: transparent;
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+  transition: background 180ms ease;
+}
+
+.command-card:hover,
+.command-card:focus-visible {
+  background: rgba(255, 250, 245, 0.56);
+}
+
+.command-card[hidden] {
+  display: none;
+}
+
+.command-tag {
+  color: var(--terracotta);
+  font-size: 0.54rem;
+  letter-spacing: 0.14em;
+}
+
+.command-name {
+  margin-top: 1rem;
+  font-family: var(--serif);
+  font-size: 1.6rem;
+}
+
+.command-description {
+  margin-top: 0.3rem;
+  color: var(--ink-soft);
+  font-size: 0.72rem;
+  line-height: 1.6;
+}
+
+.command-copy {
+  margin-top: auto;
+  padding-top: 1.2rem;
+  font-size: 0.62rem;
+  letter-spacing: 0.04em;
+}
+
+.copy-status {
+  min-height: 1.3rem;
+  margin: 0.75rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.72rem;
+}
+
+.how-section {
+  padding-top: clamp(5rem, 9vw, 9rem);
+  padding-bottom: clamp(5rem, 9vw, 9rem);
+}
+
+.how-heading {
+  margin-top: clamp(3rem, 6vw, 6rem);
+}
+
+.steps-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2.2rem;
+  margin: 4rem 0 0;
+  padding: 2rem 0 0;
+  border-top: 1px solid var(--line);
+  list-style: none;
+}
+
+.steps-list li > span {
   color: var(--terracotta);
   font-size: 0.62rem;
-  letter-spacing: 0.15em;
+  letter-spacing: 0.14em;
 }
 
-.ritual-icon {
-  position: relative;
-  width: 35px;
-  height: 35px;
-  margin: 2rem 0 1.7rem;
-  color: var(--terracotta);
-}
-
-.icon-sunrise::before {
-  position: absolute;
-  top: 7px;
-  left: 7px;
-  width: 20px;
-  height: 20px;
-  border: 1px solid currentColor;
-  border-radius: 50%;
-  content: "";
-}
-
-.icon-sunrise::after {
-  position: absolute;
-  right: 0;
-  bottom: 4px;
-  left: 0;
-  height: 1px;
-  background: currentColor;
-  box-shadow: 0 -7px 0 -0.2px currentColor;
-  content: "";
-}
-
-.icon-breath::before,
-.icon-breath::after {
-  position: absolute;
-  top: 8px;
-  left: 1px;
-  width: 31px;
-  height: 14px;
-  border-top: 1px solid currentColor;
-  border-radius: 50%;
-  content: "";
-}
-
-.icon-breath::after {
-  top: 16px;
-  left: 5px;
-  width: 24px;
-}
-
-.icon-evening::before {
-  position: absolute;
-  top: 5px;
-  left: 6px;
-  width: 21px;
-  height: 21px;
-  border: 1px solid currentColor;
-  border-radius: 50%;
-  content: "";
-}
-
-.icon-evening::after {
-  position: absolute;
-  top: 1px;
-  right: 0;
-  width: 20px;
-  height: 20px;
-  border-radius: 50%;
-  background: var(--paper-deep);
-  content: "";
-}
-
-.ritual-card h3 {
-  margin: 0 0 0.7rem;
+.steps-list h3 {
+  margin: 1.5rem 0 0.55rem;
   font-family: var(--serif);
-  font-size: 1.55rem;
+  font-size: 1.5rem;
   font-weight: 400;
 }
 
-.ritual-card p {
-  max-width: 275px;
+.steps-list p {
+  max-width: 320px;
   margin: 0;
   color: var(--ink-soft);
-  font-size: 0.78rem;
+  font-size: 0.77rem;
   line-height: 1.8;
+}
+
+.steps-list code {
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 0.05rem 0.28rem;
+  color: var(--terracotta);
+}
+
+.safety-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-top: 4rem;
+  border-top: 1px solid var(--line);
+  padding-top: 1.4rem;
+}
+
+.safety-mark {
+  display: grid;
+  width: 24px;
+  height: 24px;
+  flex: 0 0 auto;
+  place-items: center;
+  border: 1px solid var(--terracotta);
+  border-radius: 50%;
+  color: var(--terracotta);
+  font-family: var(--serif);
+  font-style: italic;
+}
+
+.safety-note p {
+  max-width: 760px;
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.75rem;
+  line-height: 1.8;
+}
+
+.safety-note strong {
+  color: var(--ink);
+  font-weight: 600;
 }
 
 .closing {
   position: relative;
   display: flex;
-  min-height: 580px;
+  min-height: 560px;
   overflow: hidden;
   align-items: center;
   justify-content: center;
@@ -609,7 +689,7 @@ button:focus-visible {
 }
 
 .closing h2 {
-  font-size: clamp(3.8rem, 8vw, 7.5rem);
+  font-size: clamp(3.5rem, 7.5vw, 7rem);
 }
 
 .closing h2 em {
@@ -617,15 +697,23 @@ button:focus-visible {
 }
 
 .closing-link {
-  display: inline-flex;
+  display: flex;
+  width: fit-content;
   align-items: center;
-  gap: 1rem;
-  margin-top: 2.2rem;
+  gap: 0.8rem;
+  margin: 2rem auto 0;
   border-bottom: 1px solid rgba(255, 250, 245, 0.56);
   padding-bottom: 0.65rem;
   font-family: var(--serif);
-  font-size: 1.15rem;
+  font-size: 1.05rem;
   font-style: italic;
+}
+
+.closing-secondary {
+  display: inline-block;
+  margin-top: 1.15rem;
+  color: rgba(255, 250, 245, 0.78);
+  font-size: 0.68rem;
 }
 
 .closing-note {
@@ -636,7 +724,7 @@ button:focus-visible {
   margin: 0;
   color: rgba(255, 250, 245, 0.72);
   font-size: 0.62rem;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.07em;
 }
 
 .site-footer {
@@ -647,12 +735,13 @@ button:focus-visible {
   gap: 1.5rem;
   padding: 1.25rem clamp(1.5rem, 6vw, 6.5rem);
   color: var(--ink-soft);
-  font-size: 0.65rem;
+  font-size: 0.63rem;
   letter-spacing: 0.04em;
 }
 
 .wordmark-dark {
   color: var(--ink);
+  font-size: 0.81rem;
 }
 
 .site-footer > a:last-child {
@@ -670,7 +759,7 @@ button:focus-visible {
 
   .hero-shade {
     background:
-      linear-gradient(0deg, rgba(38, 27, 30, 0.64), transparent 58%),
+      linear-gradient(0deg, rgba(38, 27, 30, 0.68), transparent 62%),
       linear-gradient(180deg, rgba(52, 33, 35, 0.3), transparent 28%);
   }
 
@@ -680,7 +769,7 @@ button:focus-visible {
   }
 
   .wordmark {
-    font-size: 1.05rem;
+    font-size: 0.82rem;
   }
 
   .menu-toggle {
@@ -728,7 +817,7 @@ button:focus-visible {
     gap: 0;
     padding: 5rem 1.5rem 1.5rem;
     transform: translateY(-10px);
-    background: rgba(54, 39, 39, 0.97);
+    background: rgba(54, 39, 39, 0.98);
     opacity: 0;
     transition: opacity 180ms ease, transform 180ms ease, visibility 180ms;
   }
@@ -757,33 +846,38 @@ button:focus-visible {
   }
 
   .hero h1 {
-    font-size: clamp(3.5rem, 14vw, 6rem);
+    max-width: 540px;
+    font-size: clamp(3.3rem, 11vw, 5.2rem);
   }
 
   .hero-description {
-    max-width: 300px;
+    max-width: 340px;
     font-size: 0.82rem;
   }
 
   .hero-note {
     right: 1.5rem;
     bottom: 5.3rem;
-    width: 115px;
+    width: 130px;
+  }
+
+  .note-index {
+    font-size: 0.46rem;
   }
 
   .hero-note p {
-    font-size: 1rem;
+    font-size: 0.95rem;
   }
 
   .hero-bottom {
     right: 1.5rem;
     bottom: 1.4rem;
     left: 1.5rem;
-    font-size: 0.55rem;
+    font-size: 0.52rem;
   }
 
   .hero-bottom > span {
-    max-width: 180px;
+    max-width: 175px;
     line-height: 1.6;
   }
 
@@ -799,7 +893,7 @@ button:focus-visible {
 
   .intro h2,
   .rituals h2 {
-    font-size: clamp(3.4rem, 13vw, 5.4rem);
+    font-size: clamp(3.2rem, 11vw, 5rem);
   }
 
   .intro-aside {
@@ -807,7 +901,7 @@ button:focus-visible {
   }
 
   .horizon-art {
-    height: 260px;
+    height: 250px;
     margin-top: 3.5rem;
   }
 
@@ -818,42 +912,68 @@ button:focus-visible {
   }
 
   .rituals-lede {
-    max-width: 350px;
+    max-width: 420px;
   }
 
-  .ritual-grid {
+  .command-filters {
+    gap: 0.5rem;
+    margin-top: 2.5rem;
+  }
+
+  .filter-button {
+    min-height: 38px;
+    padding: 0.5rem 0.8rem;
+    font-size: 0.63rem;
+  }
+
+  .command-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .command-card {
+    min-height: 180px;
+    padding: 1rem;
+  }
+
+  .command-name {
+    font-size: 1.45rem;
+  }
+
+  .steps-list {
     grid-template-columns: 1fr;
+    gap: 0;
     margin-top: 3rem;
   }
 
-  .ritual-card,
-  .ritual-card + .ritual-card {
-    min-height: 0;
-    border-left: 0;
+  .steps-list li {
     border-bottom: 1px solid var(--line);
-    padding: 1.5rem 0 2rem;
+    padding: 1.5rem 0;
   }
 
-  .ritual-card:first-child {
-    padding-top: 1.5rem;
+  .steps-list h3 {
+    margin-top: 0.8rem;
   }
 
-  .ritual-icon {
-    margin: 1.35rem 0 1rem;
+  .steps-list p {
+    max-width: 420px;
   }
 
-  .ritual-card p {
-    max-width: 360px;
+  .safety-note {
+    margin-top: 2rem;
   }
 
   .closing {
     min-height: 500px;
   }
 
+  .closing h2 {
+    font-size: clamp(3.4rem, 11vw, 5.5rem);
+  }
+
   .site-footer {
     flex-wrap: wrap;
     padding: 1.4rem 1.5rem;
-    font-size: 0.6rem;
+    font-size: 0.58rem;
   }
 
   .site-footer > span {
@@ -864,19 +984,33 @@ button:focus-visible {
 
 @media (max-width: 380px) {
   .hero h1 {
-    font-size: 3.15rem;
+    font-size: 3rem;
+  }
+
+  .hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.7rem;
   }
 
   .hero-note {
-    width: 96px;
+    width: 105px;
   }
 
   .hero-note p {
-    font-size: 0.9rem;
+    font-size: 0.86rem;
   }
 
   .hero-bottom > span {
-    max-width: 145px;
+    max-width: 135px;
+  }
+
+  .command-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .command-card {
+    min-height: 150px;
   }
 }
 

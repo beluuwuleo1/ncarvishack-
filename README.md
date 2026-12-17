@@ -1,19 +1,19 @@
 # NCARVISHACK v2.0
 
-NCARVISHACK is a purple-themed assistant persona and command-menu prompt for coding, debugging, analysis, and defensive technical tasks. It defines a concise developer-oriented voice, two presentation modes, and a text fallback menu for chat platforms that do not support interactive controls.
+NCARVISHACK v2.0 is a reusable assistant persona and command-menu prompt for coding, debugging, analysis, and defensive technical tasks. It defines a concise developer-oriented voice, two presentation modes, and text commands for chat platforms that do not support interactive controls.
 
 > **Note:** This is a role and interface prompt, not a way to bypass model safeguards. It cannot change a platform's system instructions or safety policies. Interactive buttons require support from the host application; otherwise, use the text commands below.
 
 ## Website
 
-The repository root also contains a responsive, static Haven retreat landing page inspired by the supplied warm stairway reference. It uses original SVG artwork and plain HTML, CSS, and JavaScript, with no build step or external runtime dependencies.
+The repository root contains a responsive NCARVISHACK landing page inspired by the supplied warm stairway reference. Its calm visual style introduces the assistant persona prompt, command menu, and setup steps. The command cards can be filtered and copied, and [`prompt.txt`](prompt.txt) is a downloadable plain-text version of the master prompt. The site uses HTML, CSS, JavaScript, and original SVG artwork without a build step or external runtime dependencies.
 
 The GitHub Actions workflow in `.github/workflows/pages.yml` publishes the site on pushes to `main`. GitHub Pages must first be enabled for the repository with **Settings → Pages → Build and deployment → Source: GitHub Actions**. The available GitHub integration cannot enable that repository setting, so an administrator must complete this one-time step before the first deployment. Once deployment completes, the site will be available at [beluuwuleo1.github.io/ncarvishack-](https://beluuwuleo1.github.io/ncarvishack-/).
 
 ## Features
 
 - **JAILBREAK** and **REVERSE JAILBREAK** presentation modes.
-- A purple terminal-inspired menu with development, code, cyber-lab, and utility commands.
+- A development, code, cyber-lab, and utility command menu.
 - Text command equivalents for hosts without buttons.
 - Command-specific behavior, including a reminder appended to button-submitted `/create` requests.
 - Completeness and quality guidance for generated code and projects.
